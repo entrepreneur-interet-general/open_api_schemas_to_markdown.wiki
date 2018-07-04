@@ -4,5 +4,5 @@ How to upload to pip?
 python3 setup.py sdist
 python3 setup.py bdist_wheel --universal
 # test the distributions
-twine upload dist/*
+twine upload dist/* --skip-existing 
 ```
